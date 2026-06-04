@@ -1,0 +1,434 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f4f7fb;
+  color: #1f2937;
+}
+
+/* Header */
+
+header {
+  width: 100%;
+  background: #ffffff;
+  padding: 16px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.website-name {
+  font-size: 28px;
+  font-weight: 800;
+  color: #2563eb;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 600;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #2563eb;
+}
+
+.logo {
+  width: 46px;
+  height: 46px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
+
+/* Common Section */
+
+.section {
+  padding: 80px 7%;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.section-text {
+  max-width: 850px;
+  margin: 0 auto 40px;
+  text-align: center;
+  font-size: 18px;
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+/* Home Section */
+
+.home-section {
+  min-height: 90vh;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.home-content {
+  max-width: 850px;
+}
+
+.home-content h1 {
+  font-size: 62px;
+  margin-bottom: 20px;
+}
+
+.home-content p {
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+.main-btn {
+  display: inline-block;
+  background: white;
+  color: #2563eb;
+  padding: 15px 34px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 800;
+  transition: 0.3s;
+}
+
+.main-btn:hover {
+  background: #e0ecff;
+  transform: translateY(-3px);
+}
+
+/* Polls Feature Section */
+
+.feature-boxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.feature-card {
+  background: white;
+  padding: 28px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.08);
+}
+
+.feature-card h3 {
+  color: #2563eb;
+  margin-bottom: 12px;
+  font-size: 23px;
+}
+
+.feature-card p {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* Signup and Login Section */
+
+.auth-section {
+  background: #ffffff;
+}
+
+.login-bg {
+  background: #eef4ff;
+}
+
+.auth-box {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.08);
+}
+
+.auth-box label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: 700;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+.auth-box input:focus {
+  border-color: #2563eb;
+}
+
+.auth-box button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-box button:hover {
+  background: #1e40af;
+}
+
+.auth-text {
+  text-align: center;
+  margin-top: 18px;
+  color: #4b5563;
+}
+
+.auth-text a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.logout-btn {
+  background: #dc2626 !important;
+}
+
+.logout-btn:hover {
+  background: #991b1b !important;
+}
+
+/* Create Poll Section */
+
+.create-section {
+  background: #eef4ff;
+}
+
+.form-box {
+  max-width: 650px;
+  background: white;
+  margin: auto;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.08);
+}
+
+.form-box label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: 700;
+}
+
+.form-box input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+.form-box input:focus {
+  border-color: #2563eb;
+}
+
+.form-box button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-box button:hover {
+  background: #1e40af;
+}
+
+/* View Polls */
+
+.poll-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.poll-card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.08);
+}
+
+.poll-card h3 {
+  font-size: 22px;
+  margin: 12px 0;
+  color: #111827;
+}
+
+.status {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.upcoming {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.ended {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.poll-time {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.option-btn {
+  width: 100%;
+  padding: 12px;
+  margin: 7px 0;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.option-btn:hover {
+  background: #e0ecff;
+  border-color: #2563eb;
+}
+
+.option-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.result {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #374151;
+  font-weight: 600;
+}
+
+.delete-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #991b1b;
+}
+
+/* About Section */
+
+.about-section {
+  background: white;
+}
+
+.about-section p {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  font-size: 18px;
+  color: #4b5563;
+  line-height: 1.8;
+}
+
+/* Footer */
+
+footer {
+  background: #111827;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 950px) {
+  header {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .home-content h1 {
+    font-size: 42px;
+  }
+
+  .home-content p {
+    font-size: 17px;
+  }
+
+  .section h2 {
+    font-size: 32px;
+  }
+}

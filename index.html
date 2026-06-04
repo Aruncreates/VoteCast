@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoteCast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="website-name">VoteCast</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#polls">Polls</a>
+      <a href="#signup">Signup</a>
+      <a href="#login">Login</a>
+      <a href="#create-poll">Create Poll</a>
+      <a href="#view-polls">View Polls</a>
+      <a href="#about">About Us</a>
+    </nav>
+
+    <div class="logo">VC</div>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="section home-section">
+    <div class="home-content">
+      <h1>Welcome to VoteCast</h1>
+      <p>
+        VoteCast is a one-page online polling website where logged-in users can
+        create polls, participate in polls, delete their polls, and view results.
+      </p>
+      <a href="#signup" class="main-btn">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Polls Info Section -->
+  <section id="polls" class="section">
+    <h2>Polls</h2>
+    <p class="section-text">
+      A poll contains one question and exactly four mandatory options.
+      Each poll has a start time and end time.
+    </p>
+
+    <div class="feature-boxes">
+      <div class="feature-card">
+        <h3>Create Polls</h3>
+        <p>Logged-in users can create polls with four compulsory options.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Vote in Polls</h3>
+        <p>Users can participate only when the poll is active.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Delete Polls</h3>
+        <p>Users can delete only the polls created by them.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signup Section -->
+  <section id="signup" class="section auth-section">
+    <h2>Signup</h2>
+
+    <div class="auth-box">
+      <label>Full Name</label>
+      <input type="text" id="signupName" placeholder="Enter your full name" />
+
+      <label>Email</label>
+      <input type="email" id="signupEmail" placeholder="Enter your email" />
+
+      <label>Password</label>
+      <input type="password" id="signupPassword" placeholder="Create password" />
+
+      <button onclick="signupUser()">Create Account</button>
+
+      <p class="auth-text">
+        Already have an account?
+        <a href="#login">Login here</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Login Section -->
+  <section id="login" class="section auth-section login-bg">
+    <h2>Login</h2>
+
+    <div class="auth-box">
+      <label>Email</label>
+      <input type="email" id="loginEmail" placeholder="Enter your email" />
+
+      <label>Password</label>
+      <input type="password" id="loginPassword" placeholder="Enter your password" />
+
+      <button onclick="loginUser()">Login</button>
+
+      <p class="auth-text" id="loginStatus">Not logged in.</p>
+
+      <button class="logout-btn" onclick="logoutUser()">Logout</button>
+    </div>
+  </section>
+
+  <!-- Create Poll Section -->
+  <section id="create-poll" class="section create-section">
+    <h2>Create Poll</h2>
+
+    <div class="form-box">
+      <label>Poll Question</label>
+      <input type="text" id="pollQuestion" placeholder="Enter poll question" />
+
+      <label>Option 1</label>
+      <input type="text" id="option1" placeholder="Enter option 1" />
+
+      <label>Option 2</label>
+      <input type="text" id="option2" placeholder="Enter option 2" />
+
+      <label>Option 3</label>
+      <input type="text" id="option3" placeholder="Enter option 3" />
+
+      <label>Option 4</label>
+      <input type="text" id="option4" placeholder="Enter option 4" />
+
+      <label>Poll Start Time</label>
+      <input type="datetime-local" id="startTime" />
+
+      <label>Poll End Time</label>
+      <input type="datetime-local" id="endTime" />
+
+      <button onclick="createPoll()">Create Poll</button>
+    </div>
+  </section>
+
+  <!-- View Polls Section -->
+  <section id="view-polls" class="section">
+    <h2>View Polls</h2>
+    <p class="section-text">
+      View all created polls, vote in active polls, check results, and delete your own polls.
+    </p>
+
+    <div id="pollContainer" class="poll-container"></div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <h2>About Us</h2>
+    <p>
+      VoteCast is built to make voting simple, fast, and organized.
+      It helps users create timed polls, collect votes, and make better decisions.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 VoteCast | Online Polling Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
